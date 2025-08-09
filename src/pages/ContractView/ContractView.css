@@ -1,0 +1,146 @@
+.contractImageDiv {
+  height: 9rem;
+  width: 7rem;
+  background-color: rgb(246, 229, 232);
+  /* padding: 10px; */
+  border-radius: 5px;
+}
+.contractNameDiv {
+  width: fit-content;
+}
+.contractTag {
+  border-radius: 25px;
+  padding: 2px 20px;
+  color: black !important;
+}
+
+.contractDatesColMob {
+  display: none;
+}
+
+.contractTabCard {
+  height: calc(70rem - 100px);
+  overflow-y: scroll;
+  overflow-x: hidden;
+}
+.contractTabCard::-webkit-scrollbar {
+  width: 4px !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+}
+.contractTabCard::-webkit-scrollbar:hover {
+  width: 3px !important;
+}
+.contractTabCard::-webkit-scrollbar-thumb {
+  background: silver;
+  border-radius: 10px;
+  cursor: pointer !important;
+}
+
+.chatMessagesDiv {
+  /* background-color: pink; */
+  height: calc(60rem - 200px);
+  overflow-y: scroll;
+  overflow-x: hidden;
+}
+.chatMessagesDiv::-webkit-scrollbar {
+  width: 0 !important;
+}
+.chatMessagesDiv::-webkit-scrollbar-thumb {
+  background: transparent;
+}
+.contractUploadedFileMainDiv{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 95%;
+  border: 2px dashed green;
+  border-radius: 8px;
+  background-color: white;
+  color: var(--secondaryColor);
+  font-weight: 600;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+  gap:10px;
+}
+
+.contractFileUploadDiv{
+    height: 10rem;
+    width: 10rem;
+    display: flex;
+    align-items: center;
+}
+
+.contractUploadView{
+    height: 10rem;
+    width: 100%;
+    border: 2px dashed var(--secondaryColor);
+    border-radius: 8px;
+    background-color: white;
+    color: var(--secondaryColor);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.fileDeleteBtn{
+  cursor: pointer;
+}
+.fileDeleteBtn:hover{
+  color:rgb(164, 20, 20);
+}
+
+.contractPageText{
+  text-transform: uppercase;
+  color: var(--textColor);
+}
+
+@media only screen and (max-width: 576px) {
+  .contractDatesColMob {
+    display: unset;
+    font-size: 12px;
+  }
+  .contractDatesCol {
+    display: none;
+  }
+}
+
+
+.ant-steps-item-title{
+  font-size:  15px !important;
+  font-weight: 700;
+}
+.ant-steps-item-subtitle{
+  color: #00549F !important;
+  padding-left: 20px;
+}
+
+
+.ant-steps-item-description{
+  color: grey !important;
+
+}
+
+.status{
+  color: #00549F !important;
+  font-size:  15px !important;
+  font-weight: 700;
+  padding-bottom: 5px;
+}
+
+/* .ant-timeline-item-content{
+  color: #00549F !important;
+  font-size:  15px !important;
+  font-weight: 700;
+} */
+.ant-timeline-item-label{
+  color: grey !important;
+  padding-right:20px;
+}
+.timeline-space{
+  margin-bottom: 40px;
+}
+
+.contractBuildingImg{
+  height: 3.5rem;
+  width: 3.5rem;
+}

@@ -1,0 +1,12 @@
+.trackingList{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@media only screen and (max-width: 768px) {
+    .trackingList{
+        flex-direction: column;
+        gap: 10px;
+    }
+}

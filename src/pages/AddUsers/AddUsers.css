@@ -1,0 +1,6 @@
+.userEyeIcon{
+    cursor: pointer;
+}
+.userEyeIcon:hover{
+    color: var(--secondaryColor);
+}

@@ -1,0 +1,142 @@
+.componentMainDiv {
+  padding: var(--bodyPadding);
+}
+
+.textColor {
+  color: var(--textColor);
+}
+.alignCenter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.centerSpaceBetween {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.componentHeading {
+  color: var(--primaryColor);
+  width: fit-content;
+  font-size: var(--headingFontSize);
+  font-weight: 500;
+  text-align: center;
+}
+.componentSubHeading {
+  color: var(--primaryColor);
+  width: fit-content;
+  font-size: var(--subHeadingSize);
+  font-weight: 600;
+  text-align: center;
+}
+.componentParagraph {
+  color: var(--textColor);
+  width: fit-content;
+  font-size: 12px;
+  text-align: justify;
+}
+
+.two-line-clamp {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  -webkit-line-clamp: 2; /* Set the number of lines */
+}
+
+.pageText {
+  color: var(--textColor);
+}
+
+/* .formContentDiv {
+  height: calc(80vh - 80px);
+  width: 100%;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  margin-top: 1rem;
+} */
+.formContentDiv::-webkit-scrollbar {
+  width: 4px !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+}
+.formContentDiv::-webkit-scrollbar:hover {
+  width: 3px !important;
+}
+.formContentDiv::-webkit-scrollbar-thumb {
+  background: silver;
+  border-radius: 10px;
+  cursor: pointer !important;
+}
+
+.modalFormImageDiv {
+  background-color: #f0f0f0;
+  height: 100%;
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.referrenceLink {
+  color: var(--textColor);
+}
+.referrenceLink:hover {
+  color: var(--secondaryColor);
+}
+
+.statusTag {
+  color: var(--primaryColor) !important;
+  padding: 6px 0px;
+  width: 8rem;
+  font-size: var(--normalFontSize);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* @media only screen and (max-width: 576px) {
+    .formContentDiv{
+        height: calc(100vh - 300px);
+    }
+    .modalFormImageCol{
+      display: none;
+    }
+  } */
+
+@media only screen and (max-width: 768px) {
+  .centerSpaceBetween {
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+  }
+  .formContentDiv {
+    height: calc(100vh - 300px);
+  }
+  .modalFormImageCol {
+    display: none;
+  }
+}
+
+@media only screen and (min-width: 1600px) {
+  /* .modalFormImageDiv {
+      height: 80vh;
+    } */
+}
+
+button.ant-drawer-close {
+  position: absolute;
+  /* top: 10px; */
+  right: 10px;
+}
+
+.ant-result-title{
+  font-size: 17px !important;
+}
+
+
+:where(.css-dev-only-do-not-override-1gci4zx).ant-table-wrapper .ant-table.ant-table-small .ant-table-title, :where(.css-dev-only-do-not-override-1gci4zx).ant-table-wrapper .ant-table.ant-table-small .ant-table-footer, :where(.css-dev-only-do-not-override-1gci4zx).ant-table-wrapper .ant-table.ant-table-small .ant-table-cell, :where(.css-dev-only-do-not-override-1gci4zx).ant-table-wrapper .ant-table.ant-table-small .ant-table-thead>tr>th, :where(.css-dev-only-do-not-override-1gci4zx).ant-table-wrapper .ant-table.ant-table-small .ant-table-tbody>tr>th, :where(.css-dev-only-do-not-override-1gci4zx).ant-table-wrapper .ant-table.ant-table-small .ant-table-tbody>tr>td, :where(.css-dev-only-do-not-override-1gci4zx).ant-table-wrapper .ant-table.ant-table-small tfoot>tr>th, :where(.css-dev-only-do-not-override-1gci4zx).ant-table-wrapper .ant-table.ant-table-small tfoot>tr>td {
+  padding: 1px 4px;
+}

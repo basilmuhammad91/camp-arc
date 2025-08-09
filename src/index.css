@@ -1,0 +1,180 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: "Montserrat";
+  /* font-family: "Segoe UI", Arial, sans-serif; */
+}
+body{
+  background-color: #FAFBFC;
+  --textColor:grey;
+  --primaryColor:#13294B;
+  --secondaryColor:#00549F;
+  --bodyPadding:20px 30px;
+  --smallFontSize:12px;
+  --normalFontSize:14px;
+  --normalFontSize2:16px;
+  --subHeadingSize:16px;
+  --headingFontSize:18px;
+  /* --fontFamily: "Montserrat"; */
+}
+
+/* ------Ant Menu Css------- */
+.ant-menu-light.ant-menu-root.ant-menu-inline{
+  border-inline-end:unset;
+}
+.ant-menu-light .ant-menu-submenu-selected >.ant-menu-submenu-title{
+  color: var(--secondaryColor);
+  font-weight: 600;
+}
+.ant-menu-light .ant-menu-item-selected{
+  color: var(--secondaryColor);
+  font-weight: 600;
+}
+.ant-menu .ant-menu-item-group-title{
+  padding: 0px !important;
+}
+
+/* -----Ant Drawer Css------ */
+.ant-drawer .ant-drawer-header{
+  border-bottom: unset !important;
+}
+.ant-drawer-body{
+  padding: 0px 10px 24px 24px !important;
+}
+
+/* -----Ant Modal Css----- */
+.ant-modal-footer {
+  display: none !important;
+}
+
+
+/* -------Ant Stepper Css----- */
+/* .ant-steps .ant-steps-item-content{
+  display: flex !important;
+} */
+.ant-steps .ant-steps-item-process .ant-steps-item-icon{
+  background-color: var(--secondaryColor) !important;
+}
+.ant-steps-item-container>.ant-steps-item-content>.ant-steps-item-title{
+  font-size: 12px;
+  line-height: 0px;
+}
+.ant-steps .ant-steps-item-process>.ant-steps-item-container>.ant-steps-item-content>.ant-steps-item-title{
+  color: var(--secondaryColor) !important;
+}
+
+/* -------Ant Tab Css----------- */
+
+.contractTabCard .ant-tabs-nav-list {
+  display: flex !important;
+  justify-content: center !important;
+  width: 100%;
+}
+.contractTabCard .ant-tabs-tab {
+  width: 100% !important;
+  display: flex !important;
+  justify-content: center !important;
+}
+
+.contractTabCard .ant-tabs-tab .ant-tabs-tab-active {
+  width: 100% !important;
+}
+
+.contractTabCard .ant-tabs-nav-operations {
+  width: unset !important;
+  display: none !important;
+}
+.contractTabCard .ant-tabs-nav-operations-hidden {
+  width: unset !important;
+}
+.contractTabCard .ant-tabs-nav-operations .ant-tabs-nav-operations-hidden {
+  width: unset !important;
+  display: none !important;
+  left: unset !important;
+}
+.contractTabCard .ant-tabs-nav-more {
+  visibility: unset !important;
+  order: unset !important;
+}
+
+.contractTabCard .ant-tabs-ink-bar .ant-tabs-ink-bar-animated {
+  width: 100% !important;
+}
+.contractTabCard .ant-tabs .ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: var(--secondaryColor) !important ;
+}
+.contractTabCard .ant-tabs-ink-bar {
+  background-color: var(--secondaryColor) !important;
+}
+
+.ant-tabs-top >.ant-tabs-nav{
+  margin: 0px !important;
+}
+
+/* ---------Ant Tag Css-------------- */
+.ant-tag-checkable-checked{
+  background-color: var(--secondaryColor) !important;
+}
+
+/* -----------Ant Spin--------- */
+.ant-spin{
+  max-height: 80vh !important;
+}
+
+/* ----------Ant Float Button --------- */
+.ant-float-btn{
+  inset-inline-end: 40px !important;
+}
+.ant-float-btn-body{
+  background-color: var(--secondaryColor) !important;
+}
+/* .ant-float-btn-default .ant-float-btn-body .ant-float-btn-content .ant-float-btn-icon{
+  display: flex !important;
+} */
+
+.ant-float-btn .ant-float-btn-body .ant-float-btn-content .ant-float-btn-icon{
+  width:unset !important;
+}
+.ant-float-btn .ant-float-btn-body .ant-float-btn-content{
+  min-height: unset !important;
+  height: 100%;
+  width: 100% !important;
+  /* padding: 10px !important; */
+}
+
+/* -------------Ant Divider-------------------- */
+.ant-divider-horizontal{
+  margin: 6px 0 !important;
+}
+
+/* ------------------Ant Description--------------- */
+@media only screen and (max-width: 576px) {
+.ant-descriptions{
+  width: 100% !important;
+  height: fit-content !important;
+  overflow: scroll !important;
+}
+.ant-descriptions.ant-descriptions-bordered >.ant-descriptions-view{
+  width: 100vw !important;
+}
+}
+
+aside.EmojiPickerReact.epr-main{
+  height: 300px !important;
+  width: 600px !important;
+}
+
+.EmojiPickerReact .epr-preview{
+  display: none !important;
+}
+
+.ck-editor__editable_inline {
+  height: 400px;
+}
+
+.tox-notifications-container {display: none !important;}
+
+.disabledField .ant-input[disabled]{
+  color:unset !important;
+  background-color: unset !important;
+}

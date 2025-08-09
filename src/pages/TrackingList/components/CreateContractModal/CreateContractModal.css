@@ -1,0 +1,57 @@
+.contractModalInnerDiv {
+  max-height: 90vh;
+  /* height: 30rem; */
+  width: 100%;
+  overflow-y: hidden;
+  overflow-x: hidden; 
+}
+.contractModalInnerDiv::-webkit-scrollbar {
+  width: 4px !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+}
+.contractModalInnerDiv::-webkit-scrollbar:hover {
+  width: 3px !important;
+}
+.stepFormMainDiv{ 
+  padding: 10px;
+}
+
+.chatInputField{
+  margin-top: 1rem;
+  color: var(--textColor);
+  gap: 5px;
+  border-radius: 50px;
+  border: 1px solid rgba(19, 41, 75, 0.12);
+  background: #FFF;
+}
+
+.contractModal  .ant-modal-content {
+  padding: 0px !important;
+}
+
+.contractFormContentDiv{
+  max-height: calc(90vh - 30px);
+  width: 100%;
+  /* overflow-y: scroll; */
+  /* overflow-x: hidden;  */
+  margin-top: 1rem;
+}
+.contractFormContentDiv::-webkit-scrollbar {
+  width: 4px !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+}
+.contractFormContentDiv::-webkit-scrollbar:hover {
+  width: 3px !important;
+}
+.contractFormContentDiv::-webkit-scrollbar-thumb {
+  background: silver;
+  border-radius: 10px; 
+  cursor: pointer !important;
+}
+@media only screen and (min-width: 1600px) {
+  /* .contractModalInnerDiv {
+    height: calc(80vh);
+  } */
+}

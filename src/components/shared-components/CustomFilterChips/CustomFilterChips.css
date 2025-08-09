@@ -1,0 +1,16 @@
+.chipTags {
+  width: 5.9rem;
+  text-align: center;
+  border-radius: 25px;
+  cursor: pointer;
+  border-color: var(--secondaryColor);
+  font-family: var(--fontFamily);
+}
+.chipTags:hover {
+  text-align: center;
+  border-radius: 25px;
+  cursor: pointer;
+  border-color: white;
+  color: white;
+  /* background-color: var(--secondaryColor); */
+}

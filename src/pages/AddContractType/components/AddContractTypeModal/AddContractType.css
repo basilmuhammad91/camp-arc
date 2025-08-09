@@ -1,0 +1,24 @@
+.contractModalInnerDiv{
+    max-height: 80vh;
+    /* padding: 20px; */
+    overflow-x: hidden;
+    overflow-y: scroll;
+  }
+  /* .editContractInnerDiv{
+  
+    padding: 20px;
+   
+  } */
+  .contractModalInnerDiv::-webkit-scrollbar {
+    width: 4px !important;
+    background: transparent !important;
+    border-radius: 0 !important;
+  }
+  .contractModalInnerDiv::-webkit-scrollbar:hover {
+    width: 3px !important;
+  }
+  .contractModalInnerDiv::-webkit-scrollbar-thumb {
+    background: silver;
+    border-radius: 10px;
+    cursor: pointer !important;
+  }

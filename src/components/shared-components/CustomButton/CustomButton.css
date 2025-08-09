@@ -1,0 +1,18 @@
+.customBtn{
+    background-color: var(--secondaryColor);
+    color: white;
+    /* height: 40px; */
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.customBtnOutline{
+    background-color: white;
+    color: var(--secondaryColor);
+    /* height: 40px; */
+    display: flex;
+    align-items: center;
+    border-color: 1px solid var(--secondaryColor);
+    gap: 5px;
+}

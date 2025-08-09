@@ -1,0 +1,101 @@
+.vendorImageDiv {
+  height: 6rem;
+  width: 6rem;
+  background-color: var(--primaryColor);
+  border-radius: 50px;
+  color: white;
+  font-size: var(--subHeadingSize);
+}
+
+.contactPersonImgDiv {
+  height: 3rem;
+  width: 3rem;
+  background-color: var(--primaryColor);
+  border-radius: 50px;
+  color: white;
+}
+
+.vendorModalInnerDiv{
+  max-height: 70vh;
+  padding: 20px;
+  overflow-x: hidden;
+  overflow-y: scroll;
+}
+.editContractInnerDiv{
+
+  padding: 20px;
+ 
+}
+.vendorModalInnerDiv::-webkit-scrollbar {
+  width: 4px !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+}
+.vendorModalInnerDiv::-webkit-scrollbar:hover {
+  width: 3px !important;
+}
+.vendorModalInnerDiv::-webkit-scrollbar-thumb {
+  background: silver;
+  border-radius: 10px;
+  cursor: pointer !important;
+}
+
+
+/* ------------------------ */
+.tabs {
+  width: 100%;
+  margin-top: 2rem;
+}
+
+.tab-header {
+  display: flex;
+  width: 100%;
+  /* height: 5rem; */
+  align-items: center;
+  overflow-x: scroll;
+  border-radius: 5px;
+}
+.tab-header::-webkit-scrollbar {
+  width: 0 !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+}
+.tab-header::-webkit-scrollbar:hover {
+  width: 0 !important;
+}
+
+.tab-item {
+  /* flex: 1; */
+  padding: 0.5rem 3rem;
+  background-color: #f5f7fa;
+  cursor: pointer;
+  transition: background-color 0.6s ease;
+  /* font-weight: bold; */
+  color: var(--textColor);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  /* width:12rem ; */
+  /* border-radius: 5px; */
+}
+
+.tab-item.active {
+  background-color: #d6ecff;
+  border-radius: 5px;
+  color: var(--secondaryColor);
+  font-weight: 600;
+  /* animation: slideIn 0.5s ease; */
+}
+
+@keyframes slideIn {
+  0% {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}

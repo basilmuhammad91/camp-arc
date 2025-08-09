@@ -1,0 +1,5 @@
+.editContractDiv{
+    height: fit-content;
+    color: var(--primaryColor) !important;
+    /* font-weight: 600; */
+}
